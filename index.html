@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AU Games: IONFALL</title>
+<meta name="claude:search" content="Website of the indie studio AU Games for IONFALL, a 2D space tower defense game for Windows. Visitors watch gameplay, browse towers and bosses, apply to playtest with name and email in a tester panel, save a pilot profile that recommends a first tower, and write to support. Dark space look with cyan and gold, in English and Turkish. Game landing page, press page.">
+<meta name="description" content="IONFALL is a space tower defense game by AU Games. Protect the Core against a swarm that never pauses.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/icon.webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="tr" lang="tr">İçeriğe geç</span></a>
+<header class="site"><div class="wrap">
+  <a class="brand" href="#home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 1h36l13 13v36L50 63H14L1 50V14z" fill="#62e6ff"/><path d="M8 49 19 15h5l11 34M13 37h17" fill="none" stroke="#04222e" stroke-width="6"/><path d="M38 15v26l6 6h6l6-6V15" fill="none" stroke="#04222e" stroke-width="6"/></svg><span>AU Games</span></a>
+  <nav id="nav" aria-label="Main"><a href="#home"><span data-l="en">Home</span><span data-l="tr" lang="tr">Ana sayfa</span></a><a href="#game"><span data-l="en">The game</span><span data-l="tr" lang="tr">Oyun</span></a><a href="#arsenal"><span data-l="en">Towers and bosses</span><span data-l="tr" lang="tr">Kuleler ve bosslar</span></a><a href="#studio"><span data-l="en">Studio</span><span data-l="tr" lang="tr">Stüdyo</span></a><a href="#support"><span data-l="en">Support</span><span data-l="tr" lang="tr">Destek</span></a><a href="#panel"><span data-l="en">Tester panel</span><span data-l="tr" lang="tr">Test paneli</span></a></nav>
+  <button class="lang" id="lang" type="button" aria-label="Türkçe">TR</button>
+</div></header>
+
+<main id="main">
+
+<!-- HOME -->
+<div class="page" id="p-home">
+  <section class="hero">
+    <video id="clip" autoplay muted loop playsinline poster="img/battle.jpg" aria-label="IONFALL gameplay"><source src="img/battle.mp4" type="video/mp4"></video>
+    <div class="wrap">
+      <h1 class="logo"><img src="img/logo.webp" alt="IONFALL" width="1360" height="383"></h1>
+      <p class="tag"><span data-l="en">Protect the Core. Every defeat makes you stronger.</span><span data-l="tr" lang="tr">Çekirdeği koru. Her yenilgi seni güçlendirir.</span></p>
+      <p class="lead"><span data-l="en">A space tower defense where the enemy comes from every gate at once and never stops for a breather.</span><span data-l="tr" lang="tr">Düşmanın bütün geçitlerden aynı anda geldiği ve hiç mola vermediği bir uzay kule savunması.</span></p>
+      <div class="row"><a class="btn" href="#panel"><span data-l="en">Ask to playtest</span><span data-l="tr" lang="tr">Test oyuncusu ol</span></a><a class="btn alt" href="#game"><span data-l="en">See how it plays</span><span data-l="tr" lang="tr">Nasıl oynandığına bak</span></a></div>
+      <p class="small"><span data-l="en">In development for Windows. The video is real gameplay.</span><span data-l="tr" lang="tr">Windows için geliştiriliyor. Video gerçek oynanıştır.</span></p>
+    </div>
+    <button class="pause" id="pause" type="button"><span data-l="en">Pause video</span><span data-l="tr" lang="tr">Videoyu durdur</span></button>
+  </section>
+
+  <section class="hello" id="hello" hidden><div class="wrap"><p id="hello-text"></p><a href="#profile"><span data-l="en">Open your profile</span><span data-l="tr" lang="tr">Profilini aç</span></a></div></section>
+
+  <section class="band"><div class="wrap">
+    <h2><span data-l="en">Stage 1 sends 751 enemies. Stage 20 sends 17,841.</span><span data-l="tr" lang="tr">1. bölümde 751 düşman gelir. 20. bölümde 17.841.</span></h2>
+    <p class="lead"><span data-l="en">There are no waves to wait out. Each stage is one unbroken assault, and it thickens until the last machine falls.</span><span data-l="tr" lang="tr">Aralarında soluklanacağın dalgalar yok. Her bölüm kesintisiz tek bir akındır ve son makine düşene kadar yoğunlaşır.</span></p>
+    <ol class="swarm" aria-label="Enemies per stage"><li><em>751</em><i style="height:3.5%"></i><b>1</b></li><li><i style="height:3.9%"></i><b>2</b></li><li><i style="height:4.6%"></i><b>3</b></li><li><i style="height:3.2%"></i><b>4</b></li><li class=b><i style="height:7.5%"></i><b>5</b></li><li><i style="height:11.4%"></i><b>6</b></li><li><i style="height:6.4%"></i><b>7</b></li><li><i style="height:10.3%"></i><b>8</b></li><li><i style="height:12.6%"></i><b>9</b></li><li class=b><em><span data-l="en">3,730</span><span data-l="tr" lang="tr">3.730</span></em><i style="height:17.6%"></i><b>10</b></li><li><i style="height:23.2%"></i><b>11</b></li><li><i style="height:31.7%"></i><b>12</b></li><li><i style="height:41.1%"></i><b>13</b></li><li><i style="height:31.7%"></i><b>14</b></li><li class=b><i style="height:39.3%"></i><b>15</b></li><li><i style="height:47.3%"></i><b>16</b></li><li><i style="height:64.7%"></i><b>17</b></li><li><i style="height:79.1%"></i><b>18</b></li><li><i style="height:82.1%"></i><b>19</b></li><li class=b><em><span data-l="en">17,841</span><span data-l="tr" lang="tr">17.841</span></em><i style="height:84.0%"></i><b>20</b></li></ol>
+    <p class="keyline small"><span style="--c:var(--core)"><span data-l="en">Enemies in the stage, normal difficulty</span><span data-l="tr" lang="tr">Bölümdeki düşman sayısı, normal zorluk</span></span><span style="--c:var(--shard)"><span data-l="en">Boss stage</span><span data-l="tr" lang="tr">Boss bölümü</span></span></p>
+  </div></section>
+
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <h2><span data-l="en">Build, hold, come back stronger</span><span data-l="tr" lang="tr">Kur, dayan, daha güçlü dön</span></h2>
+    <div class="steps">
+      <figure><img src="img/shot-close.webp" alt="" loading="lazy"><figcaption><h3><span data-l="en">Build beside the road</span><span data-l="tr" lang="tr">Yolun kenarına kur</span></h3><p><span data-l="en">Place five kinds of tower on fixed pads, and move them while the fight is on.</span><span data-l="tr" lang="tr">Beş tür kuleyi sabit platformlara yerleştir, savaş sürerken yerlerini değiştir.</span></p></figcaption></figure>
+      <figure><img src="img/shot-late.webp" alt="" loading="lazy"><figcaption><h3><span data-l="en">Hold every gate</span><span data-l="tr" lang="tr">Bütün geçitleri tut</span></h3><p><span data-l="en">Up to four gates feed one core. Drop meteors, stun bombs and your own rocket where the line bends.</span><span data-l="tr" lang="tr">Dört geçide kadar düşman tek çekirdeğe akar. Hattın zayıfladığı yere meteor, şok bombası ve kendi roketini gönder.</span></p></figcaption></figure>
+      <figure><img src="img/shot-tree.webp" alt="" loading="lazy"><figcaption><h3><span data-l="en">Spend what you earned</span><span data-l="tr" lang="tr">Kazandığını harca</span></h3><p><span data-l="en">Win or lose, you bring back Core Shards for a tech tree of 66 upgrades.</span><span data-l="tr" lang="tr">Kazan ya da kaybet, 66 geliştirmelik teknoloji ağacı için Çekirdek Parçası getirirsin.</span></p></figcaption></figure>
+    </div>
+  </div></section>
+
+  <section class="band hull"><div class="wrap">
+    <h2><span data-l="en">Four bosses, four ways to lose</span><span data-l="tr" lang="tr">Dört boss, kaybetmenin dört yolu</span></h2>
+    <p class="lead"><span data-l="en">Every fifth stage ends with a mech. If it touches the core, the run is over.</span><span data-l="tr" lang="tr">Her beşinci bölüm bir mekayla biter. Çekirdeğe dokunursa bölüm biter.</span></p>
+    <div class="lineup"><a href="#boss-warden" style="--bg:#7fd8f2"><img src="img/boss-warden.webp" alt=""><span><b><span data-l="en">Shield Warden</span><span data-l="tr" lang="tr">Kalkan Muhafızı</span></b><span data-l="en">Stage 5</span><span data-l="tr" lang="tr">5. bölüm</span></span></a><a href="#boss-carrier" style="--bg:#f7a55b"><img src="img/boss-carrier.webp" alt=""><span><b><span data-l="en">Hive Carrier</span><span data-l="tr" lang="tr">Yuva Taşıyıcı</span></b><span data-l="en">Stage 10</span><span data-l="tr" lang="tr">10. bölüm</span></span></a><a href="#boss-commander" style="--bg:#f49bdc"><img src="img/boss-commander.webp" alt=""><span><b><span data-l="en">Overdrive Commander</span><span data-l="tr" lang="tr">Hız Komutanı</span></b><span data-l="en">Stage 15</span><span data-l="tr" lang="tr">15. bölüm</span></span></a><a href="#boss-titan" style="--bg:#b99bff"><img src="img/boss-titan.webp" alt=""><span><b><span data-l="en">Orbital Titan</span><span data-l="tr" lang="tr">Orbital Titan</span></b><span data-l="en">Stage 20</span><span data-l="tr" lang="tr">20. bölüm</span></span></a></div>
+  </div></section>
+
+  <section class="band"><div class="wrap two">
+    <div><h2><span data-l="en">Which tower should you start with?</span><span data-l="tr" lang="tr">Hangi kuleyle başlamalısın?</span></h2>
+    <p class="lead"><span data-l="en">Tell us how you like to play. Your pilot profile picks a first tower for you and remembers it on your next visit.</span><span data-l="tr" lang="tr">Nasıl oynamayı sevdiğini söyle. Pilot profilin sana ilk kuleni seçsin ve bir sonraki ziyaretinde hatırlasın.</span></p>
+    <div class="row"><a class="btn" href="#profile"><span data-l="en">Create a pilot profile</span><span data-l="tr" lang="tr">Pilot profili oluştur</span></a></div></div>
+    <img class="shot" src="img/shot-menu.webp" alt="IONFALL main menu" loading="lazy">
+  </div></section>
+</div>
+
+<!-- GAME -->
+<div class="page" id="p-game">
+  <section class="band"><div class="wrap">
+    <h1 class="h2"><span data-l="en">Every gate, one core, no pauses</span><span data-l="tr" lang="tr">Bütün geçitler, tek çekirdek, mola yok</span></h1>
+    <p class="lead"><span data-l="en">Start with a quiet map and a handful of credits. Build, press Space, and every gate opens together. A resupply lands every 20 seconds, so you keep building while you fight.</span><span data-l="tr" lang="tr">Sessiz bir harita ve bir avuç krediyle başlarsın. Kuleni kur, Boşluk’a bas; bütün geçitler birlikte açılır. Her 20 saniyede ikmal gelir, yani savaşırken kurmaya devam edersin.</span></p>
+    <figure style="margin-top:36px"><img class="shot" src="img/shot-battle.webp" alt="Stage 9, Snake’s Nest"><figcaption class="small"><span data-l="en">Stage 9, Snake’s Nest: two gates, one core on the left. Captured in the game with maximum upgrades.</span><span data-l="tr" lang="tr">9. bölüm: iki geçit, solda tek çekirdek. Oyun içinden, tüm geliştirmeler açıkken alındı.</span></figcaption></figure>
+  </div></section>
+
+  <section class="band hull"><div class="wrap two">
+    <div><p class="big">66</p><h2><span data-l="en">upgrades in the tech tree</span><span data-l="tr" lang="tr">geliştirme, tek teknoloji ağacı</span></h2>
+    <p class="lead"><span data-l="en">Towers do not level up mid-battle. You raise them here, between runs. Core Shards buy most upgrades. Quantum Crystals buy tower tiers, and you earn those by clearing a stage without a single leak.</span><span data-l="tr" lang="tr">Kuleler savaşta seviye atlamaz; onları burada, denemeler arasında yükseltirsin. Çoğu geliştirme Çekirdek Parçası ister. Kule seviyeleri ise Kuantum Kristali ister; onu da bir bölümü hiç sızıntı vermeden geçerek kazanırsın.</span></p>
+    <p class="lead"><span data-l="en">Changed your mind? Resetting the tree refunds everything.</span><span data-l="tr" lang="tr">Fikrini mi değiştirdin? Ağacı sıfırlamak her şeyi iade eder.</span></p></div>
+    <img class="shot" src="img/shot-tree.webp" alt="Tech tree" loading="lazy">
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2><span data-l="en">After the campaign, and beside it</span><span data-l="tr" lang="tr">Kampanyadan sonra ve yanında</span></h2>
+    <div class="modes">
+      <div style="--c:var(--core)"><h3><span data-l="en">Endless mode</span><span data-l="tr" lang="tr">Sonsuz mod</span></h3><p><span data-l="en">Opens after stage 20. Random map, an assault that never ends, and your score is how long you last.</span><span data-l="tr" lang="tr">20. bölümden sonra açılır. Rastgele harita, bitmeyen bir akın; skorun dayandığın süredir.</span></p></div>
+      <div style="--c:var(--shard)"><h3><span data-l="en">Daily challenge</span><span data-l="tr" lang="tr">Günlük meydan okuma</span></h3><p><span data-l="en">One map and three modifiers, the same for everyone that day. Your own upgrades stay out of it.</span><span data-l="tr" lang="tr">O gün herkes için aynı harita ve üç değiştirici. Kendi geliştirmelerin sayılmaz.</span></p></div>
+      <div style="--c:var(--plasma)"><h3><span data-l="en">Tower lab</span><span data-l="tr" lang="tr">Kule laboratuvarı</span></h3><p><span data-l="en">Pick any enemy, any health, any number, and see what your towers really do. No rewards, no risk.</span><span data-l="tr" lang="tr">Düşmanı, canını ve sayısını sen seç; kulelerinin gerçekte ne yaptığını gör. Ödül yok, risk yok.</span></p></div>
+    </div>
+  </div></section>
+
+  <section class="band hull"><div class="wrap two top">
+    <div><h2><span data-l="en">Three difficulties</span><span data-l="tr" lang="tr">Üç zorluk</span></h2>
+      <p class="lead"><span data-l="en">Bars show enemy health. Harder settings also send bigger, faster crowds and pay more shards.</span><span data-l="tr" lang="tr">Çubuklar düşman canını gösterir. Zor ayarlar daha kalabalık ve hızlı gelir, daha çok parça verir.</span></p>
+      <div class="bars">
+        <div><b><span data-l="en">Normal</span><span data-l="tr" lang="tr">Normal</span></b><i style="width:58.8%;--c:var(--core)"><span data-l="en">100%</span><span data-l="tr" lang="tr">%100</span></i></div>
+        <div><b><span data-l="en">Hard</span><span data-l="tr" lang="tr">Zor</span></b><i style="width:76.5%;--c:var(--shard)"><span data-l="en">130%, shards +25%</span><span data-l="tr" lang="tr">%130, parça +%25</span></i></div>
+        <div><b><span data-l="en">Nightmare</span><span data-l="tr" lang="tr">Kâbus</span></b><i style="width:100%;--c:var(--missile)"><span data-l="en">170%, shards +60%</span><span data-l="tr" lang="tr">%170, parça +%60</span></i></div>
+      </div></div>
+    <div><h2><span data-l="en">Controls</span><span data-l="tr" lang="tr">Kontroller</span></h2><table><tr><th scope="row"><kbd><span data-l="en">Left click</span><span data-l="tr" lang="tr">Sol tık</span></kbd></th><td><span data-l="en">Build on an empty pad, or open a tower</span><span data-l="tr" lang="tr">Boş platforma kule kur ya da kuleyi aç</span></td></tr><tr><th scope="row"><kbd><span data-l="en">Drag</span><span data-l="tr" lang="tr">Sürükle</span></kbd><kbd>M</kbd></th><td><span data-l="en">Move a tower to another pad, even mid-assault</span><span data-l="tr" lang="tr">Kuleyi başka platforma taşı, akın sürerken bile</span></td></tr><tr><th scope="row"><kbd><span data-l="en">Right click</span><span data-l="tr" lang="tr">Sağ tık</span></kbd></th><td><span data-l="en">Fire the Command Rocket from the core</span><span data-l="tr" lang="tr">Çekirdekten Komuta Roketi ateşle</span></td></tr><tr><th scope="row"><kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd></th><td><span data-l="en">Great laser beam, meteor, shock bomb</span><span data-l="tr" lang="tr">Büyük lazer ışını, meteor, şok bombası</span></td></tr><tr><th scope="row"><kbd><span data-l="en">Space</span><span data-l="tr" lang="tr">Boşluk</span></kbd></th><td><span data-l="en">End preparation and start the assault</span><span data-l="tr" lang="tr">Hazırlığı bitir, akını başlat</span></td></tr><tr><th scope="row"><kbd>F</kbd></th><td><span data-l="en">Game speed, from x1 to x4</span><span data-l="tr" lang="tr">Oyun hızı, x1’den x4’e</span></td></tr><tr><th scope="row"><kbd><span data-l="en">Mouse wheel</span><span data-l="tr" lang="tr">Fare tekerleği</span></kbd></th><td><span data-l="en">Zoom towards the cursor</span><span data-l="tr" lang="tr">İmlece doğru yakınlaş</span></td></tr></table>
+    <p class="small" style="margin-top:16px"><span data-l="en">A gamepad works too.</span><span data-l="tr" lang="tr">Oyun kolu da çalışır.</span></p></div>
+  </div></section>
+</div>
+
+<!-- ARSENAL -->
+<div class="page" id="p-arsenal">
+  <section class="band"><div class="wrap">
+    <h1 class="h2"><span data-l="en">Five tower families</span><span data-l="tr" lang="tr">Beş kule ailesi</span></h1>
+    <p class="lead"><span data-l="en">Each family has two tiers and then a fork. You take 3A or 3B, never both.</span><span data-l="tr" lang="tr">Her ailenin iki kademesi, sonra bir yol ayrımı var. 3A ya da 3B’yi seçersin, ikisini birden değil.</span></p>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Towers"></div>
+    <div class="fam" id="fam" role="tabpanel" tabindex="0"></div>
+  </div></section>
+
+  <section class="band hull"><div class="wrap two">
+    <div><h2><span data-l="en">What walks the road</span><span data-l="tr" lang="tr">Yoldan kim geliyor</span></h2>
+    <table><tr><th scope="row"><span data-l="en">Drone</span><span data-l="tr" lang="tr">Temel Drone</span></th><td class="soft"><span data-l="en">Moves in tight packs that pile up at every corner.</span><span data-l="tr" lang="tr">Sıkışık sürüler hâlinde yürür, her köşede yığılır.</span></td></tr><tr><th scope="row"><span data-l="en">Swift Hover</span><span data-l="tr" lang="tr">Hızlı Hover</span></th><td class="soft"><span data-l="en">Zigzags and sprints. A phase shield absorbs the first hits and grows back.</span><span data-l="tr" lang="tr">Zikzak çizer, ara ara hızlanır. Faz kalkanı ilk vuruşları emer ve yenilenir.</span></td></tr><tr><th scope="row"><span data-l="en">Heavy Tank</span><span data-l="tr" lang="tr">Ağır Mek</span></th><td class="soft"><span data-l="en">Slow, armoured, and blocks the road for everyone behind it. At half health it overloads: faster, with more armour.</span><span data-l="tr" lang="tr">Yavaş ve zırhlıdır, arkasındaki sürüye yolu tıkar. Canı yarıya inince aşırı yüklenir: hızlanır, zırhı artar.</span></td></tr></table></div>
+    <img class="shot" src="img/enemies.webp" alt="Heavy tank, hover and two drones" loading="lazy">
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2 style="margin-bottom:36px"><span data-l="en">The bosses</span><span data-l="tr" lang="tr">Bosslar</span></h2>
+      <article class="boss" id="boss-warden" style="--bg:#7fd8f2">
+        <div class="art"><img src="img/boss-warden.webp" alt="Shield Warden" loading="lazy"></div>
+        <div class="txt"><span class="st"><span data-l="en">Stage 5</span><span data-l="tr" lang="tr">5. bölüm</span></span><h3><span data-l="en">Shield Warden</span><span data-l="tr" lang="tr">Kalkan Muhafızı</span></h3><p><span data-l="en">Carries an energy shield worth 40% of its health. Leave it alone for five seconds and the shield refills.</span><span data-l="tr" lang="tr">Canının %40’ı kadar enerji kalkanı taşır. Beş saniye hasar almazsa kalkan yeniden dolar.</span></p><p class="tip"><span data-l="en">Keep it under constant fire. Towers with long reload gaps let it recover.</span><span data-l="tr" lang="tr">Ateşi hiç kesme. Atış arası uzun kuleler ona toparlanma fırsatı verir.</span></p></div>
+      </article>
+      <article class="boss" id="boss-carrier" style="--bg:#f7a55b">
+        <div class="art"><img src="img/boss-carrier.webp" alt="Hive Carrier" loading="lazy"></div>
+        <div class="txt"><span class="st"><span data-l="en">Stage 10</span><span data-l="tr" lang="tr">10. bölüm</span></span><h3><span data-l="en">Hive Carrier</span><span data-l="tr" lang="tr">Yuva Taşıyıcı</span></h3><p><span data-l="en">A walking hangar. Every five seconds it releases four drones and a hover, for as long as it stands.</span><span data-l="tr" lang="tr">Yürüyen bir hangar. Ayakta kaldığı sürece her beş saniyede dört drone ve bir hover salar.</span></p><p class="tip"><span data-l="en">Area damage clears the escort while single-target towers work on the hull.</span><span data-l="tr" lang="tr">Alan hasarı refakatçileri temizlerken tek hedefli kuleler gövdeye çalışsın.</span></p></div>
+      </article>
+      <article class="boss" id="boss-commander" style="--bg:#f49bdc">
+        <div class="art"><img src="img/boss-commander.webp" alt="Overdrive Commander" loading="lazy"></div>
+        <div class="txt"><span class="st"><span data-l="en">Stage 15</span><span data-l="tr" lang="tr">15. bölüm</span></span><h3><span data-l="en">Overdrive Commander</span><span data-l="tr" lang="tr">Hız Komutanı</span></h3><p><span data-l="en">Its aura makes every nearby enemy 35% faster, so the crowd around it reaches you first.</span><span data-l="tr" lang="tr">Aurası yakınındaki bütün düşmanları %35 hızlandırır; etrafındaki kalabalık sana ondan önce ulaşır.</span></p><p class="tip"><span data-l="en">Slow and freeze the crowd so the aura has less to work with.</span><span data-l="tr" lang="tr">Kalabalığı yavaşlat ve dondur ki auranın işine yarayacak bir şey kalmasın.</span></p></div>
+      </article>
+      <article class="boss" id="boss-titan" style="--bg:#b99bff">
+        <div class="art"><img src="img/boss-titan.webp" alt="Orbital Titan" loading="lazy"></div>
+        <div class="txt"><span class="st"><span data-l="en">Stage 20</span><span data-l="tr" lang="tr">20. bölüm</span></span><h3><span data-l="en">Orbital Titan</span><span data-l="tr" lang="tr">Orbital Titan</span></h3><p><span data-l="en">The last stage. At 66% and 33% health it sheds armour, speeds up, calls six hovers and silences nearby towers for three seconds.</span><span data-l="tr" lang="tr">Son bölüm. Canı %66 ve %33’e inince zırhını döker, hızlanır, altı hover çağırır ve yakındaki kuleleri üç saniye susturur.</span></p><p class="tip"><span data-l="en">Spread your towers out, so one pulse cannot silence all of them.</span><span data-l="tr" lang="tr">Kulelerini dağıt; tek bir darbe hepsini birden susturamasın.</span></p></div>
+      </article>
+  </div></section>
+</div>
+
+<!-- STUDIO -->
+<div class="page" id="p-studio">
+  <section class="band"><div class="wrap two">
+    <div><h1 class="h2"><span data-l="en">AU Games is one developer</span><span data-l="tr" lang="tr">AU Games tek kişilik bir stüdyo</span></h1>
+    <p class="lead"><span data-l="en">Arda Ulaca makes the games. The studio name is his initials, and it is also the astronomical unit: the distance from Earth to the Sun.</span><span data-l="tr" lang="tr">Oyunları Arda Ulaca yapıyor. Stüdyonun adı onun baş harfleri; aynı zamanda astronomik birim, yani Dünya ile Güneş arasındaki uzaklık.</span></p>
+    <p class="lead"><span data-l="en">IONFALL is built in Godot 4, with the towers, enemies and bosses modelled in Blender and rendered into the game.</span><span data-l="tr" lang="tr">IONFALL Godot 4 ile yapılıyor. Kuleler, düşmanlar ve bosslar Blender’da modellenip oyuna işleniyor.</span></p></div>
+    <img class="shot" src="img/core.webp" alt="The core and the enemy road, rendered in Blender">
+  </div></section>
+
+  <section class="band hull"><div class="wrap">
+    <h2><span data-l="en">Where IONFALL is going</span><span data-l="tr" lang="tr">IONFALL’un yolu</span></h2>
+    <ol class="road">
+      <li class="now"><b><span data-l="en">Now</span><span data-l="tr" lang="tr">Şimdi</span></b><p><span data-l="en">All 20 stages playable. Playtests, balance and sound.</span><span data-l="tr" lang="tr">20 bölümün hepsi oynanıyor. Test, denge ve ses.</span></p></li>
+      <li><b><span data-l="en">Early 2027</span><span data-l="tr" lang="tr">2027 başı</span></b><p><span data-l="en">Steam page opens for wishlists.</span><span data-l="tr" lang="tr">Steam sayfası istek listesi için açılır.</span></p></li>
+      <li><b><span data-l="en">June 2027</span><span data-l="tr" lang="tr">Haziran 2027</span></b><p><span data-l="en">Free demo with the first five stages.</span><span data-l="tr" lang="tr">İlk beş bölümle ücretsiz demo.</span></p></li>
+      <li><b><span data-l="en">Summer 2027</span><span data-l="tr" lang="tr">Yaz 2027</span></b><p><span data-l="en">Early Access on Steam.</span><span data-l="tr" lang="tr">Steam’de Erken Erişim.</span></p></li>
+    </ol>
+    <p class="small" style="margin-top:28px"><span data-l="en">These are plans, and dates can move.</span><span data-l="tr" lang="tr">Bunlar plandır, tarihler değişebilir.</span></p>
+  </div></section>
+
+  <section class="band"><div class="wrap two top">
+    <div><h2><span data-l="en">What changed lately</span><span data-l="tr" lang="tr">Son değişiklikler</span></h2><p class="lead"><span data-l="en">Playtesters decide more of this list than they think.</span><span data-l="tr" lang="tr">Bu listede test oyuncularının payı sandıklarından büyük.</span></p>
+    <div class="row"><a class="btn" href="#panel"><span data-l="en">Ask to playtest</span><span data-l="tr" lang="tr">Test oyuncusu ol</span></a></div></div>
+    <ul class="log" style="margin-top:0"><li><b>1.40</b><span><span data-l="en">Saving is safer: the game now keeps a backup of your last good save.</span><span data-l="tr" lang="tr">Kayıtlar daha güvenli: oyun artık son sağlam kaydının bir yedeğini tutuyor.</span></span></li><li><b>1.39</b><span><span data-l="en">48 new sounds for enemies, bosses, powers and the interface.</span><span data-l="tr" lang="tr">Düşmanlar, bosslar, güçler ve arayüz için 48 yeni ses.</span></span></li><li><b>1.38</b><span><span data-l="en">25 tower effects, each synthesised in code rather than recorded.</span><span data-l="tr" lang="tr">25 kule efekti; hepsi kayıt yerine kodla sentezlendi.</span></span></li><li><b>1.36</b><span><span data-l="en">Playtesters won every stage with the Missile Swarm alone, so its damage, range and fire rate came down.</span><span data-l="tr" lang="tr">Test oyuncuları her bölümü yalnız Füze Sürüsü ile geçiyordu; hasarı, menzili ve atış hızı düşürüldü.</span></span></li><li><b>1.35</b><span><span data-l="en">Bosses gained 70% health, and one that reaches the core now ends the run.</span><span data-l="tr" lang="tr">Bossların canı %70 arttı; çekirdeğe ulaşan boss artık bölümü bitiriyor.</span></span></li><li><b>1.34</b><span><span data-l="en">All four bosses rebuilt as walking mechs.</span><span data-l="tr" lang="tr">Dört boss da yürüyen meka olarak yeniden tasarlandı.</span></span></li></ul>
+  </div></section>
+</div>
+
+<!-- SUPPORT -->
+<div class="page" id="p-support">
+  <section class="band"><div class="wrap two top">
+    <div><h1 class="h2"><span data-l="en">Write to the developer</span><span data-l="tr" lang="tr">Geliştiriciye yaz</span></h1>
+    <p class="lead"><span data-l="en">Your message goes straight to the person who can fix it. Fill this in and we will prepare the email for you to send.</span><span data-l="tr" lang="tr">Mesajın doğrudan sorunu çözebilecek kişiye gider. Formu doldur, göndereceğin e-postayı biz hazırlayalım.</span></p>
+    <p class="lead"><a href="mailto:ardaulaca.apps@gmail.com">ardaulaca.apps@gmail.com</a></p></div>
+    <form id="contact" novalidate>
+      <fieldset><legend><span data-l="en">What is it about?</span><span data-l="tr" lang="tr">Konu nedir?</span></legend><div class="pick">
+        <label><input type="radio" name="topic" id="topic-bug" value="bug" checked><span data-l="en">A bug</span><span data-l="tr" lang="tr">Bir hata</span></label>
+        <label><input type="radio" name="topic" id="topic-idea" value="idea"><span data-l="en">An idea</span><span data-l="tr" lang="tr">Bir fikir</span></label>
+        <label><input type="radio" name="topic" id="topic-press" value="press"><span data-l="en">Press or video</span><span data-l="tr" lang="tr">Basın ya da video</span></label></div></fieldset>
+      <div><label for="c-name"><span data-l="en">Your name</span><span data-l="tr" lang="tr">Adın</span></label><input type="text" id="c-name" autocomplete="name"></div>
+      <div><label for="c-msg"><span data-l="en">Message</span><span data-l="tr" lang="tr">Mesaj</span></label><textarea id="c-msg"></textarea><p class="small" id="c-hint" style="margin-top:8px"></p></div>
+      <p class="err" id="c-err" role="alert" hidden></p>
+      <div><button class="btn" type="submit"><span data-l="en">Prepare email</span><span data-l="tr" lang="tr">E-postayı hazırla</span></button></div>
+      <div id="c-out" hidden><h3 style="margin-bottom:12px"><span data-l="en">Ready to send</span><span data-l="tr" lang="tr">Göndermeye hazır</span></h3><pre class="out" id="c-text" tabindex="0"></pre>
+      <div class="row"><a class="btn" id="c-mail" href="mailto:ardaulaca.apps@gmail.com"><span data-l="en">Open in mail app</span><span data-l="tr" lang="tr">E-posta uygulamasında aç</span></a><button class="btn alt" id="c-copy" type="button"><span data-l="en">Copy text</span><span data-l="tr" lang="tr">Metni kopyala</span></button></div></div>
+    </form>
+  </div></section>
+
+  <section class="band hull"><div class="wrap two top">
+    <h2><span data-l="en">Common questions</span><span data-l="tr" lang="tr">Sık sorulanlar</span></h2>
+    <div>
+    <details><summary><span data-l="en">Can I play it now?</span><span data-l="tr" lang="tr">Şimdi oynayabilir miyim?</span></summary><p><span data-l="en">Not from a store yet. Apply in the <a href="#panel">tester panel</a> while the Steam page is being prepared.</span><span data-l="tr" lang="tr">Henüz bir mağazada yok. Steam sayfası hazırlanırken <a href="#panel">test panelinden</a> başvurabilirsin.</span></p></details>
+    <details><summary><span data-l="en">What will it cost?</span><span data-l="tr" lang="tr">Fiyatı ne olacak?</span></summary><p><span data-l="en">The price is not set. It will be announced on this site with the Steam page.</span><span data-l="tr" lang="tr">Fiyat belli değil. Steam sayfasıyla birlikte bu sitede duyurulacak.</span></p></details>
+    <details><summary><span data-l="en">Which platforms?</span><span data-l="tr" lang="tr">Hangi platformlarda?</span></summary><p><span data-l="en">Windows for now.</span><span data-l="tr" lang="tr">Şimdilik Windows.</span></p></details>
+    <details><summary><span data-l="en">Which languages?</span><span data-l="tr" lang="tr">Hangi dillerde?</span></summary><p><span data-l="en">Turkish, English, French, Spanish, German, Polish, Russian, Simplified Chinese and Traditional Chinese.</span><span data-l="tr" lang="tr">Türkçe, İngilizce, Fransızca, İspanyolca, Almanca, Lehçe, Rusça, Basitleştirilmiş Çince ve Geleneksel Çince.</span></p></details>
+    <details><summary><span data-l="en">Windows warns me when I open the playtest build.</span><span data-l="tr" lang="tr">Test sürümünü açınca Windows uyarı veriyor.</span></summary><p><span data-l="en">Playtest builds are not signed yet, so SmartScreen does not recognise them. Only run a build you received from ardaulaca.apps@gmail.com, and write to us if you are unsure.</span><span data-l="tr" lang="tr">Test sürümleri henüz imzalı değil, bu yüzden SmartScreen onları tanımıyor. Yalnızca ardaulaca.apps@gmail.com adresinden gelen sürümü çalıştır, emin değilsen bize yaz.</span></p></details>
+    <details><summary><span data-l="en">What happens to my playtest application?</span><span data-l="tr" lang="tr">Test başvuruma ne oluyor?</span></summary><p><span data-l="en">We keep your name, surname, email and answers to run the playtest and for nothing else. Ask us to delete them at any time.</span><span data-l="tr" lang="tr">Adını, soyadını, e-postanı ve cevaplarını yalnızca testi yürütmek için tutarız. İstediğin zaman silinmesini isteyebilirsin.</span></p></details>
+    <details><summary><span data-l="en">What do you do with my pilot profile?</span><span data-l="tr" lang="tr">Pilot profilimle ne yapıyorsunuz?</span></summary><p><span data-l="en">Nothing. It is stored in your own browser, we never receive it, and you can delete it from the profile page.</span><span data-l="tr" lang="tr">Hiçbir şey. Kendi tarayıcında saklanır, bize ulaşmaz ve profil sayfasından silebilirsin.</span></p></details>
+    </div>
+  </div></section>
+</div>
+
+<!-- TESTER PANEL -->
+<div class="page" id="p-panel">
+  <section class="band"><div class="wrap two top">
+    <div><h1 class="h2"><span data-l="en">Play IONFALL before release</span><span data-l="tr" lang="tr">IONFALL’u çıkmadan oyna</span></h1>
+    <p class="lead"><span data-l="en">Apply with your name, email and a short note about yourself. This panel then shows where your application stands.</span><span data-l="tr" lang="tr">Adın, e-postan ve kısa bir notla başvur. Başvurunun durumunu bu panelden takip et.</span></p>
+    <p class="lead"><span data-l="en">You need a Windows PC. The last test round changed the Missile Tower for everyone.</span><span data-l="tr" lang="tr">Bir Windows bilgisayar yeterli. Son test turu Füze Kulesi’ni herkes için değiştirdi.</span></p></div>
+    <div class="panel">
+      <form id="apply" novalidate>
+        <h2><span data-l="en">Create your application</span><span data-l="tr" lang="tr">Başvurunu oluştur</span></h2>
+        <div class="names">
+          <div><label for="a-first"><span data-l="en">Name</span><span data-l="tr" lang="tr">Ad</span></label><input type="text" id="a-first" maxlength="60" autocomplete="given-name" aria-describedby="a-first-err"><p class="err" id="a-first-err" hidden></p></div>
+          <div><label for="a-last"><span data-l="en">Surname</span><span data-l="tr" lang="tr">Soyad</span></label><input type="text" id="a-last" maxlength="60" autocomplete="family-name" aria-describedby="a-last-err"><p class="err" id="a-last-err" hidden></p></div>
+        </div>
+        <div><label for="a-mail"><span data-l="en">Email</span><span data-l="tr" lang="tr">E-posta</span></label><input type="email" id="a-mail" maxlength="254" autocomplete="email" aria-describedby="a-mail-err"><p class="err" id="a-mail-err" hidden></p></div>
+        <div><label for="a-why"><span data-l="en">Why do you want to test IONFALL?</span><span data-l="tr" lang="tr">IONFALL’u neden test etmek istiyorsun?</span></label><textarea id="a-why" class="short" maxlength="500" aria-describedby="a-why-err a-why-n"></textarea><p class="small count" id="a-why-n"></p><p class="err" id="a-why-err" hidden></p></div>
+        <div><label for="a-exp"><span data-l="en">What have you tested before? (optional)</span><span data-l="tr" lang="tr">Daha önce neleri test ettin? (isteğe bağlı)</span></label><textarea id="a-exp" class="short" maxlength="500" aria-describedby="a-exp-hint a-exp-n"></textarea><p class="small" id="a-exp-hint"><span data-l="en">Games, apps, betas. Leave it empty if this is your first.</span><span data-l="tr" lang="tr">Oyunlar, uygulamalar, betalar. İlk testinse boş bırak.</span></p><p class="small count" id="a-exp-n"></p></div>
+        <div><label class="tick" for="a-ok"><input type="checkbox" id="a-ok" aria-describedby="a-ok-err"><span><span data-l="en">AU Games may keep these details and email me about the playtest.</span><span data-l="tr" lang="tr">AU Games bu bilgileri saklayabilir ve test hakkında bana e-posta gönderebilir.</span></span></label><p class="err" id="a-ok-err" hidden></p></div>
+        <p class="err" id="a-err" role="alert" hidden></p>
+        <div><button class="btn" id="a-send" type="submit"><span data-l="en">Create application</span><span data-l="tr" lang="tr">Başvuru oluştur</span></button></div>
+        <p class="small" id="a-how"></p>
+      </form>
+      <div id="mine" hidden></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- PROFILE -->
+<div class="page" id="p-profile">
+  <section class="band"><div class="wrap two top">
+    <form id="pilot" novalidate>
+      <div><h1 class="h2"><span data-l="en">Pilot profile</span><span data-l="tr" lang="tr">Pilot profili</span></h1><p class="lead"><span data-l="en">Three answers, one recommended tower. It stays in this browser.</span><span data-l="tr" lang="tr">Üç cevap, bir kule önerisi. Bu tarayıcıda kalır.</span></p></div>
+      <div><label for="p-name"><span data-l="en">Callsign</span><span data-l="tr" lang="tr">Çağrı adın</span></label><input type="text" id="p-name" maxlength="24" autocomplete="nickname"></div>
+      <fieldset><legend><span data-l="en">What feels best?</span><span data-l="tr" lang="tr">Hangisi daha keyifli?</span></legend><div class="pick">
+        <label><input type="radio" name="style" id="s-plasma" value="plasma" checked><span data-l="en">Blowing up a whole crowd</span><span data-l="tr" lang="tr">Bütün kalabalığı patlatmak</span></label>
+        <label><input type="radio" name="style" id="s-laser" value="laser"><span data-l="en">Melting one big target</span><span data-l="tr" lang="tr">Tek büyük hedefi eritmek</span></label>
+        <label><input type="radio" name="style" id="s-cryo" value="cryo"><span data-l="en">Stopping them in their tracks</span><span data-l="tr" lang="tr">Onları olduğu yerde durdurmak</span></label>
+        <label><input type="radio" name="style" id="s-missile" value="missile"><span data-l="en">Hitting from far away</span><span data-l="tr" lang="tr">Çok uzaktan vurmak</span></label>
+        <label><input type="radio" name="style" id="s-tesla" value="tesla"><span data-l="en">Chaining from one to the next</span><span data-l="tr" lang="tr">Birinden ötekine sıçramak</span></label></div></fieldset>
+      <fieldset><legend><span data-l="en">How hard do you want it?</span><span data-l="tr" lang="tr">Ne kadar zor olsun?</span></legend><div class="pick">
+        <label><input type="radio" name="diff" id="d-normal" value="normal" checked><span data-l="en">Normal</span><span data-l="tr" lang="tr">Normal</span></label>
+        <label><input type="radio" name="diff" id="d-hard" value="hard"><span data-l="en">Hard</span><span data-l="tr" lang="tr">Zor</span></label>
+        <label><input type="radio" name="diff" id="d-nightmare" value="nightmare"><span data-l="en">Nightmare</span><span data-l="tr" lang="tr">Kâbus</span></label></div></fieldset>
+      <div><button class="btn" type="submit"><span data-l="en">Save profile</span><span data-l="tr" lang="tr">Profili kaydet</span></button></div>
+      <p id="p-status" role="status" class="small"></p>
+    </form>
+    <aside class="result" id="result" aria-live="polite"></aside>
+  </div></section>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="brand" href="#home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 1h36l13 13v36L50 63H14L1 50V14z" fill="#62e6ff"/><path d="M8 49 19 15h5l11 34M13 37h17" fill="none" stroke="#04222e" stroke-width="6"/><path d="M38 15v26l6 6h6l6-6V15" fill="none" stroke="#04222e" stroke-width="6"/></svg><span>AU Games</span></a><p class="small" style="margin-top:16px"><span data-l="en">Battle music by DavidKBD, from the Eternity Pack. Typeface: Exo 2.</span><span data-l="tr" lang="tr">Savaş müziği: DavidKBD, Eternity Pack. Yazı tipi: Exo 2.</span></p><p class="small">© 2026 AU Games. <span data-l="en">Site version 1.2.0</span><span data-l="tr" lang="tr">Site sürümü 1.2.0</span></p></div>
+  <ul><li><a href="#game"><span data-l="en">The game</span><span data-l="tr" lang="tr">Oyun</span></a></li><li><a href="#arsenal"><span data-l="en">Towers and bosses</span><span data-l="tr" lang="tr">Kuleler ve bosslar</span></a></li><li><a href="#studio"><span data-l="en">Studio and roadmap</span><span data-l="tr" lang="tr">Stüdyo ve yol haritası</span></a></li></ul>
+  <ul><li><a href="#panel"><span data-l="en">Tester panel</span><span data-l="tr" lang="tr">Test paneli</span></a></li><li><a href="#support"><span data-l="en">Support</span><span data-l="tr" lang="tr">Destek</span></a></li><li><a href="#profile"><span data-l="en">Pilot profile</span><span data-l="tr" lang="tr">Pilot profili</span></a></li><li><a href="mailto:ardaulaca.apps@gmail.com">ardaulaca.apps@gmail.com</a></li></ul>
+</div></footer>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/panel.js"></script>
+</body>
+</html>
